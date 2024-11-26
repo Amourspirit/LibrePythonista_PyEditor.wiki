@@ -1,0 +1,10 @@
+Welcome to the LibrePythonista-PyEditor wiki!
+
+LibrePythonista-PyEditor is a Python code editor for use with the flatpak version of [LibreOffice](https://www.libreoffice.org) and the [LibrePythonista](https://extensions.libreoffice.org/en/extensions/show/99231) extension.
+
+## Installation
+
+Navigate to the [latest release](https://github.com/Amourspirit/LibrePythonista_PyEditor/releases/latest) and download the `LibrePythonista_PyEditor.flatpak` file.
+
+After download in the terminal where the downloaded file exit, run `flatpak install LibrePythonista_PyEditor.flatpak`
+You will be prompted for your `sudo` password to allow the install to work.
