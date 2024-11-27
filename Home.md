@@ -14,6 +14,14 @@ flatpak install LibrePythonista_PyEditor.flatpak
 
 You will be prompted for your `sudo` password to allow the install to work.
 
+## Uninstall
+
+If you need to uninstall the flatpak the command is:
+
+```sh
+flatpak uninstall io.github.amourspirit.LibrePythonista_PyEditor
+```
+
 ## Screenshots
 
 ![Screenshot of Python Editor with python code](https://github.com/user-attachments/assets/bfe54760-84ee-48c7-b07a-b18431f81cdd)
