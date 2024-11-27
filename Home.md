@@ -13,3 +13,9 @@ flatpak install LibrePythonista_PyEditor.flatpak
 ```
 
 You will be prompted for your `sudo` password to allow the install to work.
+
+## Screenshots
+
+![Screenshot of Python Editor with python code](https://github.com/user-attachments/assets/bfe54760-84ee-48c7-b07a-b18431f81cdd)
+
+![Screenshot of python editor with python code showing auto complete](https://github.com/user-attachments/assets/878c8c52-34f4-47cd-b2c8-bfc869b750bc)
